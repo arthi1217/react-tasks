@@ -1,5 +1,4 @@
-# react-tasks
-Writing
+
 🚀 React Tasks Practice Project
 
 A beginner-friendly ReactJS practice application developed to demonstrate core React concepts including State, Props, Hooks, Component Architecture, and Form Validation.
